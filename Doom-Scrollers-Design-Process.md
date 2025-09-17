@@ -1,6 +1,38 @@
-# Prototyping Process
+# FIRST STAGE 
+## Empathise 
+### Research 
+### Interviews
 
-## Aim & Scope of the Prototype
+## Define 
+### Problem Statement 
+### Audience 
+### Design Opportunity 
+### Existing Solution 
+
+## Ideate
+### Brainstorming Session 
+### Concept 1: Focus Pod
+### Concept 2: Slapper
+
+## Revisiting Research 
+
+## Prototype
+### Focus Pod
+### Slapper
+ 
+
+## Testing 
+### Methodology 
+### Results 
+### Analysis
+
+# SECOND STAGE 
+## Ideate 
+## Prototype 
+## Testing   
+
+# THIRD STAGE
+## Prototype
 
 
 ## Interactivity Level

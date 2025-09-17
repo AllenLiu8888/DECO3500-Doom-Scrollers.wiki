@@ -18,6 +18,15 @@
 
 ## Prototype
 ### Focus Pod
+
+#### Interactivity Level
+
+#### Importance of Data
+
+#### Technology for Production
+
+#### Primary Platform/Device
+
 ### Slapper
  
 

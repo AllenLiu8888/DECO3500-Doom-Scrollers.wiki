@@ -1,11 +1,11 @@
-Welcome to the DECO3500-Doom-Scrollers wiki!
+# Prototyping Process
 
-# Week 4
+## Aim & Scope of the Prototype
 
-# Week 5
+## Interactivity Level
 
-# Week 6
+## Importance of Data
 
-# Week 7
+## Technology for Production
 
-# Week 8
+## Primary Platform/Device

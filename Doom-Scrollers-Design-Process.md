@@ -29,16 +29,24 @@
 # SECOND STAGE 
 ## Ideate 
 ## Prototype 
+
+### Interactivity Level
+
+### Importance of Data
+
+### Technology for Production
+
+### Primary Platform/Device
 ## Testing   
 
 # THIRD STAGE
 ## Prototype
 
+### Interactivity Level
 
-## Interactivity Level
+### Importance of Data
 
-## Importance of Data
+### Technology for Production
 
-## Technology for Production
+### Primary Platform/Device
 
-## Primary Platform/Device

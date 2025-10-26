@@ -4,21 +4,98 @@
 * [Website](https://sunnypengdesign.my.canva.site/we-enable-brands-to-make-their-mark-in-history?fbclid=IwY2xjawNjvolleHRuA2FlbQIxMQABHqa01ZV5E9i2dGli5KeKYN6wTcERSpM0m05j_gp765w4kkDv1jgX0o-VXn8q_aem_gUz-8bLCy7Skk9bHPAWLDw)
 
 # Summary
-* what is the problem/opportunity space and how did you address it?
+## Problem Space
+Young adults are increasingly dependent on their phones, especially through short-form video platforms that encourage compulsive scrolling or social media that creates anxiety when disconnected. While many want to be more productive most solutions depend on self-control or use apps that only add more digital distractions from other applications.
+
+## Solution 
+ReFocus transforms productivity into a shared physical experience. Two connected devices in different locations start a 25-minute session when both users place their phones down. If either person picks up their phone, a loud alarm on both sides and foam-hand “slaps” the guilty party until the phone is replaced. Knowing that your friend has also committed to staying off their phone builds mutual accountability. This shared awareness strengthens offline connection, whilst building a mindful relationship with your device.
+
 
 # Prototype
-* Link to the prototype, and instructions for how to deploy and use it, including any login
-credentials
+[ReadMe](https://github.com/AllenLiu8888/DECO3500-Doom-Scrollers?tab=readme-ov-file)
 
 # Design Process 
-* Include link to Miro to show all data collected (need to update Miro) 
-* how did you tackle this problem? Use images and extended captions to explain
-the design process and how your ideas evolved. Mention any limitations and relevant
-theory.
-## First Stage 
-## Second Stage
-## Third Stage?
+Throughout the Project, the Design Thinking (add image) methodology was used. There were a total of two iteration rounds.
+This [Miro](https://miro.com/app/board/uXjVJP5xm6E=/) board contains the entire design process. 
 
-# Team Contribution
-* Include a list of who did what in the project.
+## Iteration One 
+### Empathise 
+During the Empathise stage, researched how young adults manage technology dependency, particularly around short-form video (SFV) platforms. We conducted  open-ended interviews with university students to meaningfully explore their habits and values.
 
+Key research findings:
+* High SFVs use reduces productivity (Ananya Subhra Trisha et al., 2023).
+* Instant dopamine from scrolling weakens self-control (George et al., 2023).
+* Digital addiction can’t be fixed with technology alone (Hartogsohn & Vudka, 2023).
+* Peer support increases motivation and accountablity (Aldhayan et al., 2021).
+
+Interviews confirmed these findings as participants revealed they spent 5-7 hours daily on SFVs due to FOMO and habits. They found current tools are restrictive or paid but valued peer support for maintaining focus. These insights informed our design direction to integrate social support and shared focus mechanisms.
+
+### Define
+From the insights of Empathise, we created a user persona to represent our target audience where we identified the key values of autonomy, productivity, connection and wellbeing. This ensured our design decisions stayed aligned with real user needs.
+
+From this, we defined the problem statement and realised the opportunity for a design that promotes collaboration and real-world interaction to reduce nomophobia and compulsive scrolling.
+
+To confirm this direction, we conducted a competitive analysis of existing tools. These revealed that most disconnection solutions either isolate users or increase anxiety which confirmed the need for a tangible and socially aware system that supports focus through shared accountability.
+
+### Ideate 
+During the Ideate stage, we ran a group brainstorming discussion session where we verbally shared and built on ideas based on our insights. Ideating in this way allowed for rapid idea development.
+
+* **Focus Pod** (add sketch): a distraction free space where two users are placed in pods, to prevent them from using their phones for an allocated time. It explored a slow, tangible design that separated users from digital noise while still feeling socially connected.
+* **Slapper** (add sketch),: playful accountability through physical feedback. A foam hand that reacts when a user picks up their phone. Highlights awareness through humour and making distraction both visible and shared.
+
+### Prototype 
+The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
+
+Along with their storyboards, the physical prototypes for both ideas were as followed:
+* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)
+* **Slapper**: a simple Arduino prototype with a foam hand on a stick that gently “slaps” when triggered. (images of the physical and storyboard)
+
+### Test
+We used A/B testing to compare both ideas and understand what users liked or disliked about each one. Participants were shown both prototypes and asked to imagine using each concept and share what they thought was good or bad, how effective it felt and if it was too intrusive. We took notes and short recordings of their reactions and feedback.
+
+A/B testing revealed key insights into how users value focus, productivity and social connection:
+* **Slapper**: Seen as funny, unique and social but also too intrusive for some.
+* **Focus Pod**: Seen as calm and non-intrusive and ideal for concentration.
+Users wanting quiet focus preferred the Focus Pod and those valuing interaction preferred the Slapper. 
+
+## Iteration Two 
+### Ideate
+During a brainstorming session, using the Framework for Designing Mobile Experiences for Collocated Interaction, we analysed how each idea engaged its four dimensions (framework image):
+
+* **Focus Pod**: emphasised technological coordination.
+* **Slapper**: highlighted spatial and temporal awareness.
+
+To connect these strengths and the difference in testing results, we developed ReFocus, a hybrid system combining both ideas. Each user’s pod links through shared cues and sounds to build a gentle yet tangible accountability device (final idea sketch, ideation images).
+
+### Prototype
+**Core interaction:** after both users start a 25-minute session, if either lifts the phone, both devices issue an alarm and the slapper on that guilty user’s side activates as a gentle nudge. 
+
+**Implementation:** Each device uses a sensor (HX711) to detect phone presence, an LCD to show the timer  and a buzzer and servo motor for feedback. The two devices connect using ESP32 boards that communicate wirelessly. The final prototype includes synced timers, sound and a working slapper.  Full setup is in the [ReadMe](https://github.com/AllenLiu8888/DECO3500-Doom-Scrollers?tab=readme-ov-file). 
+
+### Test 
+The aim of this testing session was to observe how users interacted with ReFocus and determine whether it motivated them to stay off their phones. We conducted observational testing during the exhibit, allowing participants to interact freely whilst we noted behaviours and reactions.
+
+Findings:
+* Most found the system amusing yet startling.
+* The alarm sound effectively prompted them to instantly put their phones down to stop it.
+* Several mentioned the sound alone was motivating enough.  
+
+However, we also note that social pressure in a public setting likely influences these quick reactions. Hence, testing in a home environment next time will help assess how users respond in a more natural context.
+
+# Team Contributions 
+**Sunny:** User Testing, Research, Product Design, Marketing Material
+
+
+**Steven:** Prototype Development, User Testing 
+
+
+**Shivika:** User Testing, Research, Product Design, Marketing Material
+
+
+**Zoe:** Research, User Testing, Marketing Material
+
+
+**Allen:** Prototype Development, User Testing
+
+
+# References

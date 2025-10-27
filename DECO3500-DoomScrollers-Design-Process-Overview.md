@@ -60,7 +60,8 @@ Users wanting quiet focus preferred the Focus Pod and those valuing interaction 
 
 ## Iteration Two 
 ### Ideate
-During a brainstorming session, using the Framework for Designing Mobile Experiences for Collocated Interaction, we analysed how each idea engaged its four dimensions (framework image):
+During a brainstorming session, using the Framework for Designing Mobile Experiences for Collocated Interaction, we analysed how each idea engaged its four dimensions. 
+<img width="1094" height="805" alt="Framework for Designing Mobile Experiences for Collocated Interaction" src="https://github.com/user-attachments/assets/859aac11-2625-4332-b704-f00f4efc9b7e" />
 
 * **Focus Pod**: emphasised technological coordination.
 * **Slapper**: highlighted spatial and temporal awareness.

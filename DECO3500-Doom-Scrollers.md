@@ -1,5 +1,6 @@
 WELCOME TO THE **DECO3500-Doom-Scrollers** WIKI !!!
 
+
 **TEAM MEMBERS:**
 
 ***
@@ -16,4 +17,7 @@ Yikai (Allen) Liu: 47672626
 
 ***
 Ziyi (Zoe) Jin: 48474500
+
+***
+
 

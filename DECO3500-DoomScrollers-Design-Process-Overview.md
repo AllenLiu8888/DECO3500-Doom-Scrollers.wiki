@@ -47,7 +47,7 @@ During the Ideate stage, we ran a group brainstorming discussion session where w
 The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
 
 Along with their storyboards, the physical prototypes for both ideas were as followed:
-* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)
+* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)[video](https://res.cloudinary.com/dd9dbngmy/video/upload/v1761524771/IMG_1444_2_zz9fzp.mov)
 * **Slapper**: a simple Arduino prototype with a foam hand on a stick that gently “slaps” when triggered. (images of the physical and storyboard)
 
 ### Test

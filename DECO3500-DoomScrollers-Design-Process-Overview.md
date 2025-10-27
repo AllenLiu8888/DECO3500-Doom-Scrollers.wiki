@@ -10,12 +10,18 @@ Young adults are increasingly dependent on their phones, especially through shor
 ## Solution 
 ReFocus transforms productivity into a shared physical experience. Two connected devices in different locations start a 25-minute session when both users place their phones down. If either person picks up their phone, a loud alarm on both sides and foam-hand “slaps” the guilty party until the phone is replaced. Knowing that your friend has also committed to staying off their phone builds mutual accountability. This shared awareness strengthens offline connection, whilst building a mindful relationship with your device.
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab58716e-ff39-44d6-b4c3-c767a302e7e5" />
+
+
 
 # Prototype
 [ReadMe](https://github.com/AllenLiu8888/DECO3500-Doom-Scrollers?tab=readme-ov-file)
 
 # Design Process 
-Throughout the Project, the Design Thinking (add image) methodology was used. There were a total of two iteration rounds.
+Throughout the Project, the Design Thinking methodology was used. There were a total of two iteration rounds.
+
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/e3c82414-8dbb-4a37-91e2-f9aa71319f56" />
+
 This [Miro](https://miro.com/app/board/uXjVJP5xm6E=/) board contains the entire design process. 
 
 ## Iteration One 
@@ -47,7 +53,7 @@ During the Ideate stage, we ran a group brainstorming discussion session where w
 The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
 
 Along with their storyboards, the physical prototypes for both ideas were as followed:
-* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)
+* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)![Testing Before Start](https://raw.githubusercontent.com/AllenLiu8888/DECO3500-Doom-Scrollers/633d53103a04ed71e1a11e6a52cc9c874dbca41f/Static/TestingBeforeStart.png)
 
 
 

@@ -10,7 +10,8 @@ Young adults are increasingly dependent on their phones, especially through shor
 ## Solution 
 ReFocus transforms productivity into a shared physical experience. Two connected devices in different locations start a 25-minute session when both users place their phones down. If either person picks up their phone, a loud alarm on both sides and foam-hand “slaps” the guilty party until the phone is replaced. Knowing that your friend has also committed to staying off their phone builds mutual accountability. This shared awareness strengthens offline connection, whilst building a mindful relationship with your device.
 
-> <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab58716e-ff39-44d6-b4c3-c767a302e7e5" />
+> <img width="593" height="383" alt="image" src="https://github.com/user-attachments/assets/edee6994-2ad5-4c14-9b7f-0d46baa62929" />
+
 
 
 
@@ -93,20 +94,30 @@ Users wanting quiet focus preferred the Focus Pod and those valuing interaction 
 ## Iteration Two 
 ### Ideate
 During a brainstorming session, using the Framework for Designing Mobile Experiences for Collocated Interaction, we analysed how each idea engaged its four dimensions. 
-<img width="600" alt="Framework for Designing Mobile Experiences for Collocated Interaction" src="https://github.com/user-attachments/assets/859aac11-2625-4332-b704-f00f4efc9b7e" />
+
+
+> <img width="500" alt="Framework for Designing Mobile Experiences for Collocated Interaction" src="https://github.com/user-attachments/assets/859aac11-2625-4332-b704-f00f4efc9b7e" />
 
 * **Focus Pod**: emphasised technological coordination.
 * **Slapper**: highlighted spatial and temporal awareness.
 
-To connect these strengths and the difference in testing results, we developed ReFocus, a hybrid system combining both ideas. Each user’s pod links through shared cues and sounds to build a gentle yet tangible accountability device (final idea sketch, ideation images).
+To connect these strengths and the difference in testing results, we developed ReFocus, a hybrid system combining both ideas. Each user’s pod links through shared cues and sounds to build a gentle yet tangible accountability device.
+> <img width="408" height="510" alt="image" src="https://github.com/user-attachments/assets/3ea2b053-0503-43f2-b045-d93ad461b4e4" />
+> <img width="462" height="330" alt="image" src="https://github.com/user-attachments/assets/20987240-d67f-432f-9377-72c085a21cfd" />
+
 
 ### Prototype
 **Core interaction:** after both users start a 25-minute session, if either lifts the phone, both devices issue an alarm and the slapper on that guilty user’s side activates as a gentle nudge. 
 
 **Implementation:** Each device uses a sensor (HX711) to detect phone presence, an LCD to show the timer  and a buzzer and servo motor for feedback. The two devices connect using ESP32 boards that communicate wirelessly. The final prototype includes synced timers, sound and a working slapper.  Full setup is in the [ReadMe](https://github.com/AllenLiu8888/DECO3500-Doom-Scrollers?tab=readme-ov-file). 
+> <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab58716e-ff39-44d6-b4c3-c767a302e7e5" />
 
 ### Test 
 The aim of this testing session was to observe how users interacted with ReFocus and determine whether it motivated them to stay off their phones. We conducted observational testing during the exhibit, allowing participants to interact freely whilst we noted behaviours and reactions.
+
+> <img width="612" height="360" alt="image" src="https://github.com/user-attachments/assets/3597e14d-a9d5-4411-b7bc-8edd10dbeb6c" />
+> <img width="525" height="301" alt="image" src="https://github.com/user-attachments/assets/95129e15-064a-413d-b0ae-07565a614264" />
+
 
 Findings:
 * Most found the system amusing yet startling.

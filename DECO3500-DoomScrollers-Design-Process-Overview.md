@@ -45,9 +45,16 @@ These insights informed our design direction to integrate social support and sha
 ### Define
 From the insights of Empathise, we created a user persona to represent our target audience where we identified the key values of autonomy, productivity, connection and wellbeing. This ensured our design decisions stayed aligned with real user needs.
 
+<img width="553" height="533" alt="image" src="https://github.com/user-attachments/assets/da1efb75-4bea-4c65-832d-05c8c129e680" />
+
 From this, we defined the problem statement and realised the opportunity for a design that promotes collaboration and real-world interaction to reduce nomophobia and compulsive scrolling.
 
-To confirm this direction, we conducted a competitive analysis of existing tools. These revealed that most disconnection solutions either isolate users or increase anxiety which confirmed the need for a tangible and socially aware system that supports focus through shared accountability.
+
+To confirm this direction, we conducted a competitive analysis of existing tools. 
+
+<img width="388" height="565" alt="image" src="https://github.com/user-attachments/assets/348c8f7d-e4f6-4c08-88b6-d1840217d77d" />
+
+These revealed that most disconnection solutions either isolate users or increase anxiety which confirmed the need for a tangible and socially aware system that supports focus through shared accountability.
 
 ### Ideate 
 During the Ideate stage, we ran a group brainstorming discussion session where we verbally shared and built on ideas based on our insights. Ideating in this way allowed for rapid idea development.

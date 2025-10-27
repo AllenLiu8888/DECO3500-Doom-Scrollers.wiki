@@ -34,7 +34,13 @@ Key research findings:
 * Digital addiction can’t be fixed with technology alone (Hartogsohn & Vudka, 2023).
 * Peer support increases motivation and accountablity (Aldhayan et al., 2021).
 
-Interviews confirmed these findings as participants revealed they spent 5-7 hours daily on SFVs due to FOMO and habits. They found current tools are restrictive or paid but valued peer support for maintaining focus. These insights informed our design direction to integrate social support and shared focus mechanisms.
+Interviews confirmed these findings as participants revealed they spent 5-7 hours daily on SFVs due to FOMO and habits. They found current tools are restrictive or paid but valued peer support for maintaining focus. 
+
+<img width="869" height="760" alt="image" src="https://github.com/user-attachments/assets/9c269196-a872-4990-bb49-b2019a8fd396" />
+
+
+These insights informed our design direction to integrate social support and shared focus mechanisms.
+
 
 ### Define
 From the insights of Empathise, we created a user persona to represent our target audience where we identified the key values of autonomy, productivity, connection and wellbeing. This ensured our design decisions stayed aligned with real user needs.

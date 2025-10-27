@@ -33,7 +33,7 @@ Followed by the fourth principle, _**Advocacy**_, requires taking an ethical sta
 Action building on this, the _**Action**_ principle transforms ethical intentions into concrete modifications. To address concerns about the Slapper, ReFocus will incorporate adjustable haptic intensity, allowing users to personalise feedback to their comfort level. Furthermore, an opt-in consent feature will require users to agree to physical feedback before each session, translating ethical reflection into practical design that upholds user autonomy and wellbeing.
 
 ## Accountability
-The final principle, _**Accountability**_, highlights taking collective responsibility for the ethical values embedded in the design. For ReFocus, this involves establishing mechanisms that ensure ethical awareness remains an ongoing, shared commitment.
+The final principle, _**Accountability**_, highlights taking collective responsibility for the ethical values embedded in the design. For ReFocus, this involves establishing mechanisms that ensure ethical awareness remains an ongoing and shared commitment.
 
 # Key Approach
 One key approach is to conduct regular team reflection sessions, where we discuss emerging ethical concerns and evaluate whether design choices align with the group’s values of wellbeing, autonomy, and respect. Additionally, implementing regular user feedback sections allows users to voice concerns or suggest improvements, making users active contributors to the system’s ethical evolution. Through transparent documentation, open communication, and shared evaluation, we collectively uphold responsibility for ethical integrity throughout the design lifecycle.

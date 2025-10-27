@@ -102,8 +102,10 @@ During a brainstorming session, using the Framework for Designing Mobile Experie
 * **Slapper**: highlighted spatial and temporal awareness.
 
 To connect these strengths and the difference in testing results, we developed ReFocus, a hybrid system combining both ideas. Each user’s pod links through shared cues and sounds to build a gentle yet tangible accountability device.
+> <img width="532" height="487" alt="image" src="https://github.com/user-attachments/assets/8b266a11-c849-4e60-8d62-9bb799b75104" />
 > <img width="408" height="510" alt="image" src="https://github.com/user-attachments/assets/3ea2b053-0503-43f2-b045-d93ad461b4e4" />
 > <img width="462" height="330" alt="image" src="https://github.com/user-attachments/assets/20987240-d67f-432f-9377-72c085a21cfd" />
+
 
 
 ### Prototype

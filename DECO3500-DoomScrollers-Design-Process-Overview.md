@@ -10,7 +10,7 @@ Young adults are increasingly dependent on their phones, especially through shor
 ## Solution 
 ReFocus transforms productivity into a shared physical experience. Two connected devices in different locations start a 25-minute session when both users place their phones down. If either person picks up their phone, a loud alarm on both sides and foam-hand “slaps” the guilty party until the phone is replaced. Knowing that your friend has also committed to staying off their phone builds mutual accountability. This shared awareness strengthens offline connection, whilst building a mindful relationship with your device.
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab58716e-ff39-44d6-b4c3-c767a302e7e5" />
+> <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab58716e-ff39-44d6-b4c3-c767a302e7e5" />
 
 
 
@@ -20,7 +20,7 @@ ReFocus transforms productivity into a shared physical experience. Two connected
 # Design Process 
 Throughout the Project, the Design Thinking methodology was used. There were a total of two iteration rounds.
 
-<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/e3c82414-8dbb-4a37-91e2-f9aa71319f56" />
+> <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/e3c82414-8dbb-4a37-91e2-f9aa71319f56" />
 
 This [Miro](https://miro.com/app/board/uXjVJP5xm6E=/) board contains the entire design process. 
 
@@ -36,7 +36,7 @@ Key research findings:
 
 Interviews confirmed these findings as participants revealed they spent 5-7 hours daily on SFVs due to FOMO and habits. They found current tools are restrictive or paid but valued peer support for maintaining focus. 
 
-<img width="869" height="760" alt="image" src="https://github.com/user-attachments/assets/9c269196-a872-4990-bb49-b2019a8fd396" />
+> <img width="869" height="760" alt="image" src="https://github.com/user-attachments/assets/9c269196-a872-4990-bb49-b2019a8fd396" />
 
 
 These insights informed our design direction to integrate social support and shared focus mechanisms.
@@ -45,14 +45,14 @@ These insights informed our design direction to integrate social support and sha
 ### Define
 From the insights of Empathise, we created a user persona to represent our target audience where we identified the key values of autonomy, productivity, connection and wellbeing. This ensured our design decisions stayed aligned with real user needs.
 
-<img width="553" height="533" alt="image" src="https://github.com/user-attachments/assets/da1efb75-4bea-4c65-832d-05c8c129e680" />
+> <img width="553" height="533" alt="image" src="https://github.com/user-attachments/assets/da1efb75-4bea-4c65-832d-05c8c129e680" />
 
 From this, we defined the problem statement and realised the opportunity for a design that promotes collaboration and real-world interaction to reduce nomophobia and compulsive scrolling.
 
 
 To confirm this direction, we conducted a competitive analysis of existing tools. 
 
-<img width="388" height="565" alt="image" src="https://github.com/user-attachments/assets/348c8f7d-e4f6-4c08-88b6-d1840217d77d" />
+> <img width="388" height="565" alt="image" src="https://github.com/user-attachments/assets/348c8f7d-e4f6-4c08-88b6-d1840217d77d" />
 
 These revealed that most disconnection solutions either isolate users or increase anxiety which confirmed the need for a tangible and socially aware system that supports focus through shared accountability.
 
@@ -61,21 +61,25 @@ During the Ideate stage, we ran a group brainstorming discussion session where w
 
 * **Focus Pod**: a distraction free space where two users are placed in pods, to prevent them from using their phones for an allocated time. It explored a slow, tangible design that separated users from digital noise while still feeling socially connected.
 
-<img width="257" height="335" alt="image" src="https://github.com/user-attachments/assets/16aefac8-0555-466e-a41c-5df1d2a738e0" />
+> <img width="257" height="335" alt="image" src="https://github.com/user-attachments/assets/16aefac8-0555-466e-a41c-5df1d2a738e0" />
 
 
 
 
 * **Slapper**: playful accountability through physical feedback. A foam hand that reacts when a user picks up their phone. Highlights awareness through humour and making distraction both visible and shared.
-<img width="419" height="310" alt="image" src="https://github.com/user-attachments/assets/680a1ee9-5621-496a-ab39-999642735019" />
+> <img width="419" height="310" alt="image" src="https://github.com/user-attachments/assets/680a1ee9-5621-496a-ab39-999642735019" />
 
 
 ### Prototype 
 The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
 
 Along with their storyboards, the physical prototypes for both ideas were as followed:
-* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)![Testing Before Start](https://raw.githubusercontent.com/AllenLiu8888/DECO3500-Doom-Scrollers/633d53103a04ed71e1a11e6a52cc9c874dbca41f/Static/TestingBeforeStart.png)
+* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. 
+> <img width="375" height="500" alt="image" src="https://github.com/user-attachments/assets/19830e16-0751-4fbe-a00d-0533344845e6" />
 
+* **Slapper**: a simple Arduino prototype with a foam hand on a stick that gently “slaps” when triggered.
+> <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/5cd71700-4d8a-40e6-82c6-a0cc17434143" />
+> <img width="415" height="510" alt="image" src="https://github.com/user-attachments/assets/f6ef4e68-c5da-4b83-9cec-40b46172147e" />
 
 
 ### Test

@@ -35,4 +35,5 @@ Action building on this, the _**Action**_ principle transforms ethical intention
 ## Accountability
 The final principle, _**Accountability**_, highlights taking collective responsibility for the ethical values embedded in the design. For ReFocus, this involves establishing mechanisms that ensure ethical awareness remains an ongoing, shared commitment.
 
+# Key Approach
 One key approach is to conduct regular team reflection sessions, where we discuss emerging ethical concerns and evaluate whether design choices align with the group’s values of wellbeing, autonomy, and respect. Additionally, implementing regular user feedback sections allows users to voice concerns or suggest improvements, making users active contributors to the system’s ethical evolution. Through transparent documentation, open communication, and shared evaluation, we collectively uphold responsibility for ethical integrity throughout the design lifecycle.

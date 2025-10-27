@@ -16,7 +16,7 @@ The first A is _**Awareness**_, which allows us to recognise ethical or social i
 Our target audience consists of students seeking to improve productivity through collaborative and motivational study sessions.
 
 ## Articulation
-The second principle,_** Articulation**_ , emphasises recognising and balancing the relative merits of different viewpoints and value systems in the design process. In the context of ReFocus, this principle is demonstrated through the prioritisation of two key user values -  collaboration and concentration. The Slapper encourages a sense of shared motivation and simultaneous engagement among users, fostering a collaborative study environment. Meanwhile, the Focus Pod supports individual concentration by helping users monitor and maintain their focus time, ensuring that personal productivity and group accountability coexist harmoniously within the design
+The second principle, _** Articulation**_ , emphasises recognising and balancing the relative merits of different viewpoints and value systems in the design process. In the context of ReFocus, this principle is demonstrated through the prioritisation of two key user values -  collaboration and concentration. The Slapper encourages a sense of shared motivation and simultaneous engagement among users, fostering a collaborative study environment. Meanwhile, the Focus Pod supports individual concentration by helping users monitor and maintain their focus time, ensuring that personal productivity and group accountability coexist harmoniously within the design
 
 ## Anticipation
 _**Anticipation**_ involves forecasting intended uses and potential misuses.

@@ -47,7 +47,7 @@ During the Ideate stage, we ran a group brainstorming discussion session where w
 The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
 
 Along with their storyboards, the physical prototypes for both ideas were as followed:
-* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)![Testing Before Start](https://raw.githubusercontent.com/AllenLiu8888/DECO3500-Doom-Scrollers/633d53103a04ed71e1a11e6a52cc9c874dbca41f/Static/TestingBeforeStart.png)
+* **Focus Pod:** a small pad as the “phone bay.” When a phone is placed, it signals focus mode showing that the phone’s presence means attention. (images of the physical and storyboard)
 
 
 

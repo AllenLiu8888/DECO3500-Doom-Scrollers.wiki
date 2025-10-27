@@ -59,8 +59,16 @@ These revealed that most disconnection solutions either isolate users or increas
 ### Ideate 
 During the Ideate stage, we ran a group brainstorming discussion session where we verbally shared and built on ideas based on our insights. Ideating in this way allowed for rapid idea development.
 
-* **Focus Pod** (add sketch): a distraction free space where two users are placed in pods, to prevent them from using their phones for an allocated time. It explored a slow, tangible design that separated users from digital noise while still feeling socially connected.
-* **Slapper** (add sketch),: playful accountability through physical feedback. A foam hand that reacts when a user picks up their phone. Highlights awareness through humour and making distraction both visible and shared.
+* **Focus Pod**: a distraction free space where two users are placed in pods, to prevent them from using their phones for an allocated time. It explored a slow, tangible design that separated users from digital noise while still feeling socially connected.
+
+<img width="257" height="335" alt="image" src="https://github.com/user-attachments/assets/16aefac8-0555-466e-a41c-5df1d2a738e0" />
+
+
+
+
+* **Slapper**: playful accountability through physical feedback. A foam hand that reacts when a user picks up their phone. Highlights awareness through humour and making distraction both visible and shared.
+<img width="419" height="310" alt="image" src="https://github.com/user-attachments/assets/680a1ee9-5621-496a-ab39-999642735019" />
+
 
 ### Prototype 
 The first iteration of prototypes consisted of a physical mockup paired with ChatGPT created storyboards for rapid prototyping. The storyboard was used to help users visualise the intent and function of each prototype that couldn’t be shown through the physical model alone due to it being very low-fidelity and not fully functional.
